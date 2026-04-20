@@ -1,0 +1,82 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Administrador",
+      "email": "admin@diolay.com",
+      "password": "$2b$10$uFfsaHXUCesywvYEKtCshOQtKWZf4VupX2Ocz6Fbq0iet0QEVnaqq",
+      "role": "admin",
+      "balance": 0
+    },
+    {
+      "email": "admin@pension.com",
+      "password": "$2a$10$phwTlNNfuQfmBJ/S3DCceOQvF9XtxRf0k7HkfQBu9busPEp2N3w1y",
+      "name": "Administrador",
+      "role": "admin",
+      "balance": 0,
+      "id": 2
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Almuerzo"
+    },
+    {
+      "id": 2,
+      "name": "Cena"
+    },
+    {
+      "id": 3,
+      "name": "Sopas"
+    },
+    {
+      "id": 4,
+      "name": "Bebidas"
+    },
+    {
+      "id": 5,
+      "name": "Postres"
+    }
+  ],
+  "menus": [
+    {
+      "id": 1,
+      "title": "Pollo al horno con papas",
+      "description": "Pollo jugoso al horno acompañado de papas doradas y ensalada fresca.",
+      "price": 18.5,
+      "categoryId": 1,
+      "is_available": true,
+      "image_url": "https://images.unsplash.com/photo-1604909052743-94e838986d24?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 2,
+      "title": "Sopa de maní tradicional",
+      "description": "Sopa boliviana cremosa con maní, verduras y toque de perejil.",
+      "price": 12,
+      "categoryId": 3,
+      "is_available": true,
+      "image_url": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 3,
+      "title": "Ensalada de frutas",
+      "description": "Mix de frutas de temporada con jugo natural y hojas de menta.",
+      "price": 10,
+      "categoryId": 5,
+      "is_available": true,
+      "image_url": "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&q=80&w=800"
+    },
+    {
+      "id": 4,
+      "title": "Jugo natural de naranja",
+      "description": "Jugo 100% natural, recién exprimido y sin azúcar añadida.",
+      "price": 8,
+      "categoryId": 4,
+      "is_available": true,
+      "image_url": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&q=80&w=800"
+    }
+  ],
+  "reservations": [],
+  "payments": []
+}
