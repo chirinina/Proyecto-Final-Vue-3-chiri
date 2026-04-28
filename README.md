@@ -66,8 +66,12 @@ npm run dev
 
 El aplicativo de interfaz gráfica estará listo y la URL de acceso local se pintará en consola.
 
-### 3. Credenciales de Ingreso
+Migra la base de datos 
+```bash
+npx sequelize-cli db:migrate
+```
 
+### 3. Credenciales de Ingreso
 Para revisar las áreas privadas, visualizar el CRUD administrativo y confirmar la protección del sistema, ingresa a la ventana de Login y utiliza las siguientes credenciales de acceso total:
 
 - **Correo:** admin@pension.com
